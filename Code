@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>
+</title>
+<style>
+
+div{text-align:center;padding:10px}
+#zero{display:flex;justify-content:center;aling-items:center;margin:50px;}
+#first{box-shadow:5px 7px 10px blue;border:1px solid black;margin-left:100px;height:300px;width:200px}
+#second{box-shadow:5px 7px 10px blue;border:1px solid black,}
+#third{box-shadow:5px 7px 10px blue;border:1px solid black,}
+#fourth{box-shadow:5px 7px 10px blue;border:1px solid black,}
+
+#a{display:flex;justify-content:center;margin:50px;}
+#b{border:5px solid blue;margin-left:100px;height:200px;width:200px}
+#c{border:5px solid blue;margin-left:100px;height:200px;width:200px}
+#d{border:5px solid blue;margin-left:100px;height:200px;width:200px}
+#e{border:5px solid blue;margin-left:100px;height:200px;width:200px}
+
+#front{display:flex;justify-content:center;margin:50px;}
+
+#formholder{display:flex;justify-content:center;margine:50px;}
+#form{border:5px solid aqua;}
+</style>
+</head>
+
+<body>
+<h1>
+<b>Shopper Stop</b>
+&nbsp;&nbsp;&nbsp;&nbsp; 
+
+<input type="text"placeholder="What are youeddrdrfrftrftgtgted
+&nbsp;&nbsp;&nbsp;&nbsp;
+
+<a href="login page.html"target="_blank"><b>Login</b></a>&nbsp;&nbsp;&nbsp;<b>Stores</b><br><BR>
+</h1>
+<div id="select" style="display:flex;">
+<div class="all">MEN</div>
+<div class="all">WOMEN</div>
+<div class="all"> KIDS</div>
+<div class="all">BEAUTY</div>
+<div class="all">WATCHES</div>
+<div class="all">GIFTS</div>
+<div class="all">BRANDA</div>
+<div class="all">HOMESTOP</div>
+<div class="all">STYLEHUB</div>
+<div class="all">LUXURY</div>
+</div><HR>
+
+<div id="front" style="display:flex;">
+<div id="f"><img src="login3.jpg" style="height:500px;width:300px;"></div>
+<div id="f"><img src="login2.jpg" style="height:500px;width:300px;"></div>
+<div id="f"><img src="login4.jpg" style="height:500px;width:300px;"></div>
+<div id="f"><img src="login1.jpg" style="height:500px;width:300px;"></div>
+</div>
+<hr>
+
+<div id="zero">
+
+<div id="first":center><img src="mens.png" style="height:200px;width:200px;"><br><br><br><a href="Men_collection.html"target="_blank" >MENS COLLECTION</a></div>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+<div id="second"><img src="women.jpg" style="height:200px;width:200px;"><br><BR><br><a href="Womens collection.html"target="_blank">WOMENS COLLECTION</a></div>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+<div id="third"><img src="SARKARIRESULT.png" style="height:200px;width:200px;"><br><br><br>KIDS COLLECTION</div>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+<div id="fourth"><img src="SARKARIRESULT.png" style="height:200px;width:200px;"><br><br><br>DIGITAL DEVICES</div>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+</div>
+<br><br><br><hr>
+
+<div id="a">
+<div id="b"><b><H5>OUR  MAIN OFFICE</H5></b><BR><BR>SoHo 94 Broadway St New<br>York NY 1001</div>
+<div id="c"><b><h5>PHONE NUMBER</h5></b><BR><BR>234-9876-5400<br>888-0123-4567(Toll Free)</div >
+<div id="d"><b><h5>FAX</h5></b><br><br>1-234-567-8900</div>
+<div id="e"><b><h5>EMAIL</h5></b><br><br><u>hello@theme.com</u></div>
+</div>
+
+<div id="formholder">
+<div id="form"style="height:420px;width:700px;background-color:aqua" text-aling:center;><b><h1>Contact Us</h1></b><br>
+<input type="text" placeholder="Enter your Name"style="height:20px;width:500px;">
+<br><br><br><input type="text" placeholder="Enter a Valid E mail address"style="height:20px;width:500px;"><br><br><br>
+<input type="text"style="height:150px;width:500px;" ><br><br>
+<button>SUBMIT</button>
+</div>
+</div>
+</body>
+</html>
